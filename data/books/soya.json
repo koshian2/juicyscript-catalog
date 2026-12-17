@@ -9,6 +9,7 @@
   },
   "cover": "covers/soya.jpg",
   "eventPrices": {
+    "standard": {"紙＋電子": 1500},
     "techbookfest": {"紙＋電子": 1800, "電子": 1600}
   },
   "shops": [
