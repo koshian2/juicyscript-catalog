@@ -1,0 +1,14 @@
+{
+  "id": "aws-set-2-3",
+  "title": "Terraformで学ぶAWS・2／3巻セット",
+  "bookIds": [
+    "aws2",
+    "aws3"
+  ],
+  "eventPrices": {
+    "standard": {
+      "紙＋電子": 4500,
+      "電子": 4000
+    }
+  }
+}

@@ -10,6 +10,7 @@
   },
   "cover": "covers/aws3.jpg",
   "eventPrices": {
+    "standard": {"紙＋電子": 2500, "電子": 2000},
     "techbookfest": {"紙＋電子": 2600, "電子": 2000}
   },
   "shops": [

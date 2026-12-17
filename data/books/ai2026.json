@@ -10,6 +10,7 @@
   },
   "cover": "covers/ai2026.jpg",
   "eventPrices": {
+    "standard": {"紙＋電子": 3000, "電子": 2000},
     "techbookfest": {"紙＋電子": 3500, "電子": 2000}
   },
   "shops": [
